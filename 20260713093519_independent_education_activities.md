@@ -161,7 +161,59 @@
 2. Using only +, −, ×, and brackets, make as many different totals as you can — must use all 6 digits every time, any order
 3. Write each equation neatly and solve step by step
 
-----
+---
 
-### Also see
-- [fleeting](templates/fleeting.md)
+---
+
+# Educational Streaming
+
+> **French tip:** Many shows below offer French audio tracks in Netflix/YouTube settings — a practical immersion workaround since dedicated French-learning shows are scarce on these platforms.
+
+---
+
+## Netflix (Canada)
+
+### Ages 5–6
+
+| Title | Subject | Description |
+|---|---|---|
+| **Numberblocks** | Math | BAFTA-winning BBC show where number characters teach counting, number sense, and basic operations |
+| **Alphablocks** | English / Phonics | BBC animated letters teach phonics and reading foundations through word-building adventures |
+| **Ask the StoryBots** | Science / Life Skills | Musical animated adventures answering "how" and "why" questions (How do eyes work? Where does rain come from?) |
+| **Octonauts** | Science (marine biology) | Underwater crew explores oceans, teaching real sea creatures and ecosystems |
+| **Ada Twist, Scientist** | Science / STEM | Young scientist models curiosity and the scientific method through big questions and experiments |
+| **Hey Duggee** | Life Skills / Social-emotional | Bear scout leader guides young animals through activities building real-world life skills and empathy |
+
+### Ages 9–10
+
+| Title | Subject | Description |
+|---|---|---|
+| **Brainchild** | Science (multi-discipline) | Fast-paced STEM show covering psychology, neuroscience, oceanography through experiments — designed for curious 9–10 year olds |
+| **Emily's Wonder Lab** | Science / STEM | Scientist leads hands-on experiments covering physics, chemistry, and engineering that kids can replicate |
+| **The Magic School Bus Rides Again** | Science / Math | Ms. Frizzle's class explores biology, physics, earth science, and math. Ages 6–10 |
+| **Wild Kratts** | Science (zoology) | Brothers explore animal biology and habitats, teaching science and environmental life skills |
+| **White Rabbit Project** | Science / Engineering | MythBusters build team investigates engineering and science questions through real experiments. Ages 10+ |
+
+---
+
+## YouTube Channels
+
+### Ages 5–6
+
+| Channel | Subject | Description |
+|---|---|---|
+| **Numberblocks** | Math | Same as Netflix but free — full episodes on YouTube |
+| **Alphablocks** | English / Phonics | Same as Netflix but free — full episodes on YouTube |
+| **Super Simple Songs** | English | Simple songs and animations teaching vocabulary, phonics, and basic concepts |
+| **Sesame Street** | Language / Math / Life Skills | Classic educational content covering literacy, numeracy, and social-emotional learning |
+| **Peekaboo Kidz (Dr. Binocs Show)** | Science / General Knowledge | Science, nature, and general knowledge topics in an accessible animated format |
+
+### Ages 9–10
+
+| Channel | Subject | Description |
+|---|---|---|
+| **SciShow Kids** | Science | Fun science experiments and explanations of how things work in the natural world |
+| **Crash Course Kids** | Science | Physical science, life science, and scientific thinking with engaging visuals |
+| **Khan Academy Kids** | Math / Science | Comprehensive videos covering upper elementary math concepts and STEM topics |
+| **National Geographic Kids** | Science / Nature | Animals, nature, geography, and real-world exploration |
+| **TED-Ed** | Science / Math / Life Skills | Animated videos exploring complex topics accessibly — great for critical thinking |
